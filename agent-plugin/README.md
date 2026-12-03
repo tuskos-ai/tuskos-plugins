@@ -1,28 +1,20 @@
-# TUSKOS.AI Agent Plugin (ChatGPT, Codex, Google Antigravity, Cursor & VS Code)
+# TUSKOS.AI Agent Plugin
 
-Portable **Agent Plugins 1.0.0** package connecting **ChatGPT**, **Codex**, **Google Antigravity**, **Cursor**, and **VS Code** to TUSKOS.AI via OAuth 2.1 Streamable HTTP MCP (`https://tuskos.ai/api/mcp`).
+Portable **Agent Plugins 1.0.0** package that connects your AI app to your TUSKOS.AI studio through the OAuth 2.1 Streamable HTTP MCP server at `https://tuskos.ai/api/mcp`.
+
+## What it does
+
+- Read AI visibility reports and trends: which buyer questions mention the business, which competitors appear instead, and which sources get cited.
+- Pull confirmed Business Facts and grounded llms.txt, LocalBusiness/FAQPage JSON-LD and robots.txt fixes, then check a fix live.
+- Score pages for answer-first readiness and validate grounded Q&A copy.
+- Triage Playbook plays and draft outreach emails, social posts, site content or directory listings for approval in TUSKOS.AI.
 
 ## Install
 
-### ChatGPT (Web, Desktop & Mobile)
-Open **Settings → Apps & Connectors → Add custom MCP server**, enter `https://tuskos.ai/api/mcp`, and authenticate with **OAuth**. Supports multi-studio switching (`get_profile`), Deep Research (`search`/`fetch`), and Enterprise OIDC `/api/oauth/userinfo`.
+Install TUSKOS.AI from your app's plugin directory, or add `tuskos-ai/tuskos-plugins` as a plugin marketplace. Apps that take a remote MCP server directly can add `https://tuskos.ai/api/mcp` and sign in with OAuth. Setup steps for each app: https://tuskos.ai/ai-apps
 
-### Codex CLI & IDE
-```bash
-codex plugin marketplace add tuskos-ai/tuskos-plugins
-```
-Or add directly to `~/.codex/config.toml`:
-```toml
-[mcp_servers.tuskos]
-url = "https://tuskos.ai/api/mcp"
-```
+## Drafting and safety
 
-### Google Antigravity
-Install this plugin package from the Antigravity Plugin Marketplace (or load `./plugins/agent-plugin` locally) and authorize via OAuth 2.1 or an admin-issued Studio API key (`Settings → AI Apps`).
+Before drafting a Playbook play or answer-first copy, the plugin asks whether TUSKOS should write the draft or whether to write it in the chat. Either way, TUSKOS checks the draft server-side (grounding in confirmed facts, recipient research, listing and FAQ rules, moderation) before saving it to the studio for human approval. Launching an audit or a TUSKOS-written draft always asks you to confirm first.
 
-## User-Choice Drafting & Safety
-Before generating any Playbook play or Answer-First Q&A draft, the AI asks you whether to use:
-1. **TUSKOS Playmaker / Page Optimizer (1–2+ credits)** — purpose-optimized and eval-tested for designed drafts.
-2. **Your own AI app (`0` TUSKOS credits / `$0`)** — cheaper using your own AI subscription while still verified by TUSKOS server-side grounding, HMAC-signed recipient research, listing/FAQ checks, and strict toxicity moderation before saving to Studio for human approval.
-
-TUSKOS MCP tools can never send emails, post to social accounts, live-publish CMS updates, or post Google review replies.
+TUSKOS MCP tools never send emails, post to social accounts, publish website or CMS changes, or post Google review replies.

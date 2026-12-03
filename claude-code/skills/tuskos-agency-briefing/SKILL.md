@@ -1,6 +1,6 @@
 ---
 name: tuskos-agency-briefing
-description: Compile a grounded weekly executive or agency briefing from TUSKOS studio overview, multi-location brand rollups (Agency), Google Business Profile review trust scores, and Studio Inbox action items ($0).
+description: Compile a grounded weekly executive or agency briefing from the TUSKOS studio overview, multi-location brand rollups, Google Business Profile review health, and Studio Inbox action items.
 ---
 
 # TUSKOS Weekly Agency & Brand Briefing
@@ -9,15 +9,15 @@ Use this skill when a studio owner or agency manager asks for a weekly status re
 
 ## Workflow
 
-1. **Gather live studio signals (`$0`)**
+1. **Gather live studio signals (no credits)**
    - Call `get_studio_overview`, `list_studio_inbox`, and `list_businesses`.
    - Remember: non-admin members do not receive studio credit balances; never guess credit totals.
 
-2. **Pull multi-location brand rollups (Agency plan, `$0`)**
+2. **Pull multi-location brand rollups (Agency plan)**
    - If `planTier` is `"agency"`, call `list_location_groups`.
    - For each relevant brand group, call `get_location_rollup(groupId)` to capture average organic visibility, score delta, leading vs. lagging markets, engine-by-engine mention rates, cross-market competitors, and Playbook completion.
 
-3. **Check Google Business Profile review health (Pro & Agency, `$0`)**
+3. **Check Google Business Profile review health**
    - For priority businesses (or any business flagged in the Inbox), call `get_gbp_reviews(businessId)`.
    - Highlight the AI Review Trust Score (0–100), star rating, owner response rate, recurring customer themes, and any unanswered ≤ 3-star reviews.
    - Never offer to auto-post a Google review reply from the AI app — direct the user to the Studio Reviews tab to review and post replies.

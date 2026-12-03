@@ -13,7 +13,7 @@ Use this skill when the user asks how a business shows up in AI assistants, why 
    - Call `list_businesses` (or `search` if the user named a specific business or scan).
    - If the studio has multiple businesses and the user did not specify one, list them briefly and confirm which business to inspect.
 
-2. **Pull grounded audit data (`$0`)**
+2. **Pull grounded audit data (no credits)**
    - Call `get_visibility_report(businessId)` and `get_visibility_trends(businessId)`.
    - Never fabricate scores, competitors, or citations.
    - Report every AI engine's true `mode` (`live`, `error`, `skipped`, `dry_run`) honestly. If `isSimulated` is `true`, clearly label the report as simulated.

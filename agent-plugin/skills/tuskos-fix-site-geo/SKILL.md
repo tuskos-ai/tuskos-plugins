@@ -1,6 +1,6 @@
 ---
 name: tuskos-fix-site-geo
-description: Pull confirmed Business Facts and exact grounded llms.txt, LocalBusiness/FAQPage JSON-LD, and robots.txt AI-crawler fixes from TUSKOS.AI, apply them cleanly to the local website codebase, and verify them live for free ($0).
+description: Pull confirmed Business Facts and grounded llms.txt, LocalBusiness/FAQPage JSON-LD, and robots.txt AI-crawler fixes from TUSKOS.AI, apply them to the local website codebase, and verify them live.
 ---
 
 # TUSKOS Technical GEO / AIO Site Fixes
@@ -14,7 +14,7 @@ Use this skill when working inside a website repository to fix missing `/llms.tx
 
 ## Workflow
 
-1. **Load confirmed facts, grounded assets, and technical plays (`$0`)**
+1. **Load confirmed facts, grounded assets, and technical plays (no credits)**
    - Call `list_businesses` to confirm the target `businessId`.
    - Call `get_business_facts_and_assets(businessId)` to fetch the exact confirmed facts, `llms.txt`, `<script type="application/ld+json">` tag, and `robots.txt` guidance.
    - Call `list_playbook_plays(businessId, category: "technical")` to see every open technical play (`tech:llms`, `tech:schema`, `tech:bots`, `tech:crawl`, and site health plays).
@@ -26,7 +26,7 @@ Use this skill when working inside a website repository to fix missing `/llms.tx
      - **WordPress theme / Shopify Liquid:** place JSON-LD in `header.php` or `theme.liquid` `<head>` and document `/llms.txt` route/plugin or Studio Website-tab sync.
    - Keep `llms.txt` and JSON-LD byte-consistent with the confirmed facts from TUSKOS.AI. If a fact (like a street address) is missing, tell the user to add it in TUSKOS Studio Business Facts rather than guessing it.
 
-3. **Verify live after deployment (`$0` Check My Fix)**
+3. **Verify live after deployment (Check My Fix, no credits)**
    - Once the user confirms the changes are deployed to their live site, call `verify_play_fix(playId)` for each technical play.
-   - TUSKOS will re-fetch the live site for free (`$0` / 0 credits) and automatically move confirmed plays to `done` (`audit_verified`).
+   - TUSKOS will re-fetch the live site at no credit cost and automatically move confirmed plays to `done` (`audit_verified`).
    - If a check is still `not_live`, share the exact diagnostic message and help fix the remaining gap.
