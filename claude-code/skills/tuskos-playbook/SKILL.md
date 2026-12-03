@@ -21,7 +21,7 @@ Use this skill when the user wants to review Playbook plays, move plays across c
 
 2. **Ask the user who should handle the draft (REQUIRED unless already chosen)**
    - Before drafting any play (`outreach_email`, `social`, `site_content`, or `listing`), present both options from `draftingOptions` with the explicit quality-vs-cost warning:
-     - **Option 1 — Let TUSKOS Playmaker handle the draft** *(exact credit & USD price from `draftingOptions`)*: TUSKOS Playmaker is specifically optimized and eval-tested to produce designed, brand-consistent drafts (and generates branded social visuals for social plays). *(Unavailable when the studio is in Quiet Mode.)*
+     - **Option 1 — Let TUSKOS Playmaker handle the draft** *(exact credit & USD price from `draftingOptions`)*: TUSKOS Playmaker is specifically optimized and eval-tested to produce designed, brand-consistent drafts. *(Unavailable when the studio is in Quiet Mode.)*
      - **Option 2 — Let your own AI app handle the draft (`0` TUSKOS credits / `$0`)**: Cheaper because it uses your own AI subscription at 0 TUSKOS credits, while still enforced by TUSKOS's server-side grounding, verified recipient research, hidden-reply screening, listing/FAQ rules, and strict toxicity checks before saving for Studio approval — with the warning that TUSKOS is optimized for designed drafts.
 
 3. **Execute the user's chosen drafting path**

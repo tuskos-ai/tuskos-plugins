@@ -8,7 +8,7 @@
     "email": "hello@tuskos.ai",
     "url": "https://tuskos.ai"
   },
-  "homepage": "https://tuskos.ai",
+  "homepage": "https://tuskos.ai/ai-apps",
   "repository": "https://github.com/tuskos-ai/tuskos-plugins",
   "license": "MIT",
   "icon": "./assets/icon.png",
@@ -17,14 +17,21 @@
   "extensions": {
     "com.openai": {
       "interface": {
-        "displayName": "TUSKOS.AI — AI Search Visibility (GEO, AIO, AEO & SEO)",
-        "shortDescription": "Audit AI search visibility, fix llms.txt & JSON-LD, verify fixes live, and draft Playbook plays.",
+        "displayName": "TUSKOS.AI",
+        "shortDescription": "AI search visibility for SMBs",
         "longDescription": "Connect ChatGPT, Codex, Google Antigravity, Cursor, and VS Code to your TUSKOS.AI studio via OAuth 2.1 MCP to audit AI visibility, apply confirmed-facts llms.txt & JSON-LD fixes, verify fixes live for $0, and draft Playbook plays with your choice of TUSKOS Playmaker or your own AI ($0).",
         "developerName": "TUSKOS.AI",
         "category": "Marketing",
         "websiteURL": "https://tuskos.ai",
         "privacyPolicyURL": "https://tuskos.ai/privacy",
-        "termsOfServiceURL": "https://tuskos.ai/terms"
+        "termsOfServiceURL": "https://tuskos.ai/terms",
+        "supportURL": "https://tuskos.ai/ai-apps",
+        "logo": "./assets/icon.png",
+        "defaultPrompt": [
+          "How do AI assistants recommend my business?",
+          "What should I fix first to show up in AI answers?",
+          "Draft my top Playbook play"
+        ]
       },
       "auth": {
         "type": "oauth"

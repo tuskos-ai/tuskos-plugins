@@ -22,7 +22,7 @@ Install this plugin package from the Antigravity Plugin Marketplace (or load `./
 
 ## User-Choice Drafting & Safety
 Before generating any Playbook play or Answer-First Q&A draft, the AI asks you whether to use:
-1. **TUSKOS Playmaker / Page Optimizer (1–2+ credits)** — purpose-optimized and eval-tested for designed drafts and branded social visuals.
+1. **TUSKOS Playmaker / Page Optimizer (1–2+ credits)** — purpose-optimized and eval-tested for designed drafts.
 2. **Your own AI app (`0` TUSKOS credits / `$0`)** — cheaper using your own AI subscription while still verified by TUSKOS server-side grounding, HMAC-signed recipient research, listing/FAQ checks, and strict toxicity moderation before saving to Studio for human approval.
 
 TUSKOS MCP tools can never send emails, post to social accounts, live-publish CMS updates, or post Google review replies.
