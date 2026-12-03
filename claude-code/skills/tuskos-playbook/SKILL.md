@@ -30,7 +30,7 @@ Use this skill when the user wants to review Playbook plays, move plays across c
      2. Only after the user explicitly confirms credit spend, call `start_playmaker_draft(playId, confirmCreditSpend: true)`.
      3. Share the Studio review URL and remind the user nothing goes out until approved.
    - **If the user chooses their own AI app (no credits):**
-     1. Call `prepare_play_draft_context(playId)` (no credits). For outreach plays, this runs TUSKOS's server-side recipient research and returns a 30-minute signed `researchToken`.
+     1. Call `prepare_play_draft_context(playId, userChoice: "chat")` (no credits). Without `userChoice` it only returns the question to ask the user. For outreach plays, this runs TUSKOS's server-side recipient research and returns a 30-minute signed `researchToken`.
      2. Write the structured draft strictly from `confirmedBusinessFacts`, `skillRules`, and `expectedContentSchema`. Never guess an email address, invent numbers/links, or mention TUSKOS. If no contact email was found, leave `to: []` and explain in `recipientNote`.
      3. Call `save_play_draft(playId, kind, content, researchToken)` (no credits).
      4. If `save_play_draft` returns `needs_repair` or grounding issues, fix every listed problem locally and call `save_play_draft` again (no credits).

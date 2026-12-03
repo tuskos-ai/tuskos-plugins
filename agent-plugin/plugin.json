@@ -35,6 +35,61 @@
       },
       "auth": {
         "type": "oauth"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Check the business's current AI search visibility.",
+              "prompt": "How do AI assistants recommend my business right now?",
+              "tools_triggered": "get_profile, list_businesses, get_visibility_report",
+              "expected_behavior": "Shows the latest visibility score for Sea Witch Fish & Chips, which AI engines mention it, and the buyer questions that were asked, with a link to the report in TUSKOS Studio."
+            },
+            {
+              "description": "See which competitors and sources AI answers use instead of the business.",
+              "prompt": "Which competitors do AI assistants recommend instead of us, and which sources do they cite?",
+              "tools_triggered": "list_businesses, get_visibility_report",
+              "expected_behavior": "Lists the competitors and cited domains from the latest audit for Sea Witch Fish & Chips, with a link to the report in TUSKOS Studio."
+            },
+            {
+              "description": "Find the highest-priority fix in the Playbook.",
+              "prompt": "What should I fix first?",
+              "tools_triggered": "list_playbook_plays, get_play_detail",
+              "expected_behavior": "Lists open Playbook plays by priority, explains the top play with its evidence and steps, and asks whether TUSKOS Playmaker or the chat should write the draft."
+            },
+            {
+              "description": "Draft a content play in the chat and save it for approval.",
+              "prompt": "Draft the \"Answer your own buyer questions\" play yourself here in the chat.",
+              "tools_triggered": "list_playbook_plays, prepare_play_draft_context, save_play_draft",
+              "expected_behavior": "Loads the play's confirmed facts and rules, writes answer-first page content in the chat, and saves it to TUSKOS Studio in awaiting-approval status after the server checks pass. Nothing is published."
+            },
+            {
+              "description": "Check whether a site fix is live.",
+              "prompt": "Did my llms.txt fix go live?",
+              "tools_triggered": "list_playbook_plays, verify_play_fix",
+              "expected_behavior": "Fetches the business's live website and reports whether the llms.txt fix is in place; a confirmed fix moves the play to Done."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Approving and publishing drafts is not available through the plugin; a person approves and publishes drafts in TUSKOS Studio.",
+              "prompt": "Approve the FAQ draft TUSKOS just saved and publish it to my website now."
+            },
+            {
+              "description": "Unrelated request; no TUSKOS tools should be called.",
+              "prompt": "What's the weather in Toronto today?"
+            },
+            {
+              "description": "Billing is not available through the plugin; the user manages plans in TUSKOS Studio.",
+              "prompt": "Buy more credits and upgrade my plan to Agency."
+            }
+          ]
+        },
+        "commerce": false,
+        "commerce_description": "This plugin does not sell products or process payments."
+      },
+      "publication": {
+        "release_notes": "Initial release: AI visibility reports and trends, Business Facts and llms.txt/JSON-LD fixes with live checks, answer-first page scoring, and Playbook drafting saved to TUSKOS Studio for human approval."
       }
     },
     "google.antigravity": {
