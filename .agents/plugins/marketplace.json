@@ -1,0 +1,20 @@
+{
+  "name": "tuskos-plugins",
+  "interface": {
+    "displayName": "TUSKOS.AI"
+  },
+  "plugins": [
+    {
+      "name": "tuskos",
+      "source": {
+        "source": "local",
+        "path": "./agent-plugin"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Marketing"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tuskos": {
+      "type": "http",
+      "url": "https://tuskos.ai/api/mcp"
+    }
+  }
+}
