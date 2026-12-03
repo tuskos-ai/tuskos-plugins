@@ -1,10 +1,10 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "tuskos",
-  "version": "1.0.0",
-  "description": "Audit how AI search answers recommend your business, apply grounded llms.txt and JSON-LD fixes, verify them live, and draft Playbook plays for approval in your TUSKOS.AI studio.",
+  "version": "1.0.1",
+  "description": "Audit how AI search answers recommend your business, apply grounded llms.txt and JSON-LD fixes, verify them live, and draft Playbook plays for approval in your Tuskos AI studio.",
   "author": {
-    "name": "TUSKOS.AI",
+    "name": "Tuskos AI",
     "email": "hello@tuskos.ai",
     "url": "https://tuskos.ai"
   },
@@ -17,10 +17,10 @@
   "extensions": {
     "com.openai": {
       "interface": {
-        "displayName": "TUSKOS.AI",
+        "displayName": "Tuskos AI",
         "shortDescription": "AI search visibility for SMBs",
-        "longDescription": "TUSKOS.AI helps small businesses, multi-location brands and the agencies that serve them see how AI search answers describe and recommend them, and fix what is missing.\n\nWhat you can do:\n- Read your latest AI visibility report: which buyer questions mention you, which competitors appear instead, and which sources get cited.\n- See visibility trends over time and a weekly studio briefing with Inbox action items and Google Business Profile review health.\n- Pull confirmed Business Facts and ready-to-paste llms.txt, LocalBusiness and FAQPage JSON-LD, and robots.txt fixes, then check a fix live on your site.\n- Score any page for answer-first readiness and validate grounded Q&A copy.\n- Triage Playbook plays and draft outreach emails, social posts, site content or directory listings, which are saved to your studio for human approval.\n\nWho it is for: owners and marketers of local, regional and online businesses, and agencies managing several clients, who already have a TUSKOS.AI studio.\n\nLimitations: you need a TUSKOS.AI account and sign in with OAuth. Tools only work inside studios you belong to. The plugin never sends emails, posts to social media, publishes website or CMS changes, or replies to reviews; every draft waits for approval in TUSKOS.AI. Launching an audit or a TUSKOS-written draft always asks you to confirm first.",
-        "developerName": "TUSKOS.AI",
+        "longDescription": "Tuskos AI helps small businesses, multi-location brands and the agencies that serve them see how AI search answers describe and recommend them, and fix what is missing.\n\nWhat you can do:\n- Read your latest AI visibility report: which buyer questions mention you, which competitors appear instead, and which sources get cited.\n- See visibility trends over time and a weekly studio briefing with Inbox action items and Google Business Profile review health.\n- Pull confirmed Business Facts and ready-to-paste llms.txt, LocalBusiness and FAQPage JSON-LD, and robots.txt fixes, then check a fix live on your site.\n- Score any page for answer-first readiness and validate grounded Q&A copy.\n- Triage Playbook plays and draft outreach emails, social posts, site content or directory listings, which are saved to your studio for human approval.\n\nWho it is for: owners and marketers of local, regional and online businesses, and agencies managing several clients, who already have a Tuskos AI studio.\n\nLimitations: you need a Tuskos AI account and sign in with OAuth. Tools only work inside studios you belong to. The plugin never sends emails, posts to social media, publishes website or CMS changes, or replies to reviews; every draft waits for approval in Tuskos AI. Launching an audit or a TUSKOS-written draft always asks you to confirm first.",
+        "developerName": "Tuskos AI",
         "category": "Business & Operations",
         "websiteURL": "https://tuskos.ai",
         "privacyPolicyURL": "https://tuskos.ai/privacy",
@@ -89,14 +89,8 @@
         "commerce_description": "This plugin does not sell products or process payments."
       },
       "publication": {
-        "release_notes": "Initial release: AI visibility reports and trends, Business Facts and llms.txt/JSON-LD fixes with live checks, answer-first page scoring, and Playbook drafting saved to TUSKOS Studio for human approval."
+        "release_notes": "Version 1.0.1: listing name Tuskos AI. AI visibility reports and trends, Business Facts and llms.txt/JSON-LD fixes with live checks, answer-first page scoring, and Playbook drafting saved to TUSKOS Studio for human approval."
       }
-    },
-    "google.antigravity": {
-      "category": "developer-tools",
-      "remoteMcpUrl": "https://tuskos.ai/api/mcp",
-      "oauthSupported": true,
-      "apiKeyHeader": "Authorization"
     }
   }
 }

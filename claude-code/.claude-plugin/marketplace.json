@@ -1,20 +1,20 @@
 {
   "name": "tuskos-marketplace",
   "owner": {
-    "name": "TUSKOS.AI",
+    "name": "Tuskos AI",
     "email": "hello@tuskos.ai",
     "url": "https://tuskos.ai"
   },
   "metadata": {
-    "description": "Official TUSKOS.AI plugin marketplace for Claude Code, Claude.ai, and Cowork — GEO, AIO, AEO, and SEO workflows over OAuth 2.1 MCP.",
-    "version": "1.0.0"
+    "description": "Tuskos AI plugin marketplace: AI search visibility audits, grounded site fixes and Playbook drafting over OAuth 2.1 MCP.",
+    "version": "1.0.1"
   },
   "plugins": [
     {
       "name": "tuskos",
       "source": "./",
-      "description": "Audit AI search visibility, apply confirmed-facts llms.txt/JSON-LD fixes, run $0 live Check My Fix verifications, and draft Playbook plays (TUSKOS Playmaker or $0 own-AI).",
-      "version": "1.0.0",
+      "description": "Audit AI search visibility, apply grounded llms.txt and JSON-LD fixes, verify them live, and draft Playbook plays for approval in Tuskos AI.",
+      "version": "1.0.1",
       "category": "marketing"
     }
   ]

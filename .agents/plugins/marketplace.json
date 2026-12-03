@@ -1,7 +1,7 @@
 {
   "name": "tuskos-plugins",
   "interface": {
-    "displayName": "TUSKOS.AI"
+    "displayName": "Tuskos AI"
   },
   "plugins": [
     {

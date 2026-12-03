@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "tuskos": {
+      "url": "https://tuskos.ai/api/mcp"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "tuskos",
+  "displayName": "Tuskos AI",
+  "version": "1.0.1",
+  "description": "See how AI search answers recommend your business, apply grounded llms.txt and JSON-LD fixes, and draft Playbook plays for approval.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "How do AI assistants recommend my business?",
+    "What should I fix first to show up in AI answers?",
+    "Did my llms.txt fix go live?"
+  ],
+  "author": {
+    "name": "Tuskos AI",
+    "email": "hello@tuskos.ai",
+    "url": "https://tuskos.ai"
+  },
+  "homepage": "https://tuskos.ai/ai-apps",
+  "repository": "https://github.com/tuskos-ai/tuskos-plugins",
+  "license": "MIT",
+  "keywords": [
+    "geo",
+    "aeo",
+    "seo",
+    "ai-visibility",
+    "llms-txt",
+    "json-ld",
+    "local-seo"
+  ]
+}
