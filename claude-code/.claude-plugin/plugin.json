@@ -22,13 +22,8 @@
     "local-seo",
     "tuskos"
   ],
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "skills": "./skills",
   "mcpServers": "./.mcp.json",
-  "network": {
-    "hosts": [
-      "tuskos.ai"
-    ]
-  },
-  "privacyPolicy": "https://tuskos.ai/privacy"
+  "privacyPolicyUrl": "https://tuskos.ai/privacy"
 }
